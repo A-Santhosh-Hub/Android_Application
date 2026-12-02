@@ -3,8 +3,6 @@
 ==========================
 
 # 1.Firecracker Order  SanCracker
-# 📸 Preview
-<img src="https://github.com/A-Santhosh-Hub/Android_Application/blob/main/Firecracker%20Order/s2.jpg" width="220">
 
 # 💰 San Money – Multiple Person Money Management App
 
