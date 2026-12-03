@@ -40,24 +40,6 @@ This project focuses on simplicity, performance, and a modern mobile UI design.
 Developed by **SanStudio**  
 🌐 https://a-santhosh-hub.github.io/in/
 
-
----
-
-## Technology Used
-
-- Kotlin  
-- Android Studio  
-- XML Layouts  
-- MVVM Architecture  
-- Room / SharedPreferences
-
----
-
-## License
-
-This project is available for learning and personal use.
-📄 License
-
 This project is open for learning and personal use.
 For commercial use, please contact SanStudio.
 
